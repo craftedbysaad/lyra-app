@@ -20,13 +20,13 @@
 
 </div>
 
-## What's new in 1.0.15
+## What's new in 1.0.16
 
-- **Liquid buttons:** Play, pause, next and back flow like water.
-- **New sleep timer:** Pick a time or song end. It fades out softly.
-- **Download button:** One tap saves the song. Hold it for the whole album.
-- **New Settings:** Simple groups, like iPhone.
-- **Glass everywhere:** Menus, top bar and About.
+- **Liquid Glass:** The dock and buttons are real glass, like iOS 26.
+- **Clean Settings:** Simple rows like iPhone. Smooth on Android.
+- **Tidy Home:** Songs in neat lists of four.
+- **Import from Spotify:** Paste a playlist or album link in Library.
+- **YouTube downloads:** Save YouTube songs for offline.
 
 [All changes](https://github.com/craftedbysaad/lyra-app/releases/latest)
 
