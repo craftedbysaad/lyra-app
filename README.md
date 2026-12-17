@@ -15,8 +15,8 @@
 [Website](https://craftedbysaad.github.io/lyra-app/) ·
 [Instagram](https://instagram.com/filesofsaad)
 
-<img src="screenshots/lyra-light.png" width="100%" alt="Lyra in light mode: Home, Now Playing, Settings and About" />
-<img src="screenshots/lyra-dark.png" width="100%" alt="Lyra in dark mode: launch screen, Home, lyrics and Settings" />
+<img src="screenshots/lyra-light.png" width="100%" alt="Lyra 1.0.16 in light mode: Home, full screen Now Playing, lyrics and Settings" />
+<img src="screenshots/lyra-dark.png" width="75%" alt="Lyra 1.0.16 in dark mode: Home, Now Playing and Settings" />
 
 </div>
 
